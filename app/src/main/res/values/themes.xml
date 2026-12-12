@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.KhatmaTafsir" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#083423</item>
+        <item name="android:navigationBarColor">#F9F8F3</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <color name="cream">#F9F8F3</color>
+    <color name="green">#0D4834</color>
+</resources>
