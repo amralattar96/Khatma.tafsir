@@ -41,4 +41,17 @@ class ScheduleTest {
             assertEquals(604, sc.days.last().endPage)
         }
     }
+
+    @Test fun pageAyahBoundaries() {
+        assertEquals(AyahRef(1, 1), firstAyahOfPage(1))
+        assertEquals(AyahRef(1, 7), lastAyahOfPage(1))
+        assertEquals(AyahRef(2, 1), firstAyahOfPage(2))
+        assertEquals(AyahRef(2, 142), firstAyahOfPage(22)) // juz 2 starts at Al-Baqarah 142
+        assertEquals(AyahRef(114, 6), lastAyahOfPage(604))
+        assertEquals("البقرة", firstAyahOfPage(2).surahName)
+        for (p in 1 until 604) {
+            val end = lastAyahOfPage(p); val next = firstAyahOfPage(p + 1)
+            assertTrue(next == AyahRef(end.surah, end.ayah + 1) || (next.surah == end.surah + 1 && next.ayah == 1))
+        }
+    }
 }

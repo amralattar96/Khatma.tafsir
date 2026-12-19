@@ -201,6 +201,8 @@ private fun DayCard(
         Box(Modifier.fillMaxWidth().height(1.dp).background(Gold.copy(alpha = 0.35f)))
         Spacer(Modifier.height(10.dp))
         Text(plan.wirdText(), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold, color = Ink)
+        Text(plan.startAyahText(), style = MaterialTheme.typography.bodyMedium, color = Ink, modifier = Modifier.padding(top = 4.dp))
+        Text(plan.endAyahText(), style = MaterialTheme.typography.bodyMedium, color = Ink)
         Row(Modifier.padding(top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
             Text(plan.pageCountText(), style = MaterialTheme.typography.bodyMedium, color = Muted)
             Text("  •  ", color = Gold)

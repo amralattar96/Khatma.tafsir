@@ -31,3 +31,9 @@ fun DayPlan.wirdText() = "من صفحة ${startPage.ar()} إلى صفحة ${endP
 fun DayPlan.pageCountText() = "${pageCount.ar()} صفحة"
 
 fun DayPlan.juzText() = if (juzFrom == juzTo) "الجزء ${juzFrom.ar()}" else "الجزء ${juzFrom.ar()} – ${juzTo.ar()}"
+
+fun AyahRef.text() = "سورة $surahName آية ${ayah.ar()}"
+
+fun DayPlan.startAyahText() = "البداية: ${firstAyahOfPage(startPage).text()}"
+
+fun DayPlan.endAyahText() = "النهاية: ${lastAyahOfPage(endPage).text()}"
